@@ -11,7 +11,7 @@
   <a href="https://yutd.yumolf.top"
   >在线演示</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://yumowe.github.io/YuTD/"
+  <a href="https://moyinglongfei.github.io/YuTD/"
   >文档</a>
 </p>
 
